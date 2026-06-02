@@ -1,0 +1,23 @@
+# QMK build artifacts
+*.hex
+*.bin
+*.uf2
+*.elf
+*.map
+*.lss
+build/
+.qmk/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+qmk_firmware/
